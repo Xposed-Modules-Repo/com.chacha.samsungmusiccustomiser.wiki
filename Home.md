@@ -11,10 +11,12 @@ Note that three colors not working for now (Big player play button, shuffle, and
 
 ## Used libraries :
 [Fileprefs](https://github.com/chengxuncc/fileprefs)
-[PhotoshopColorPicker](https://github.com/AzeeSoft/AndroidPhotoshopColorPicker)
-[XposedBridge](https://github.com/rovo89/XposedBridge)
-[Libsuperuser](https://github.com/Chainfire/libsuperuser)
-[Airbnb Paris](https://github.com/airbnb/paris)
+***
+
+[PhotoshopColorPicker](https://github.com/AzeeSoft/AndroidPhotoshopColorPicker)\n
+[XposedBridge](https://github.com/rovo89/XposedBridge)\n
+[Libsuperuser](https://github.com/Chainfire/libsuperuser)\n
+[Airbnb Paris](https://github.com/airbnb/paris)\n
 
 If you want to help me or suggest me some ideas you can send mail
 Mail : jck0day@gmail.com
